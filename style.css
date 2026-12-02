@@ -113,7 +113,7 @@ textarea {
             rgba(10, 35, 20, 0.48),
             rgba(10, 35, 20, 0.55)
         ),
-        url("images/urban-city.png");
+       url("./urban-city.png");
 
     background-size: cover;
     background-position: center;
